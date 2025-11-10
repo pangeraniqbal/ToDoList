@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Preview</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="respons.css">
+</head>
+<body>
+
+    <!-- ⁡⁣⁣⁢Navbar⁡ -->
+<nav class="bg-sky-300 flex items-center px-6 py-5 z-20 top-0 w-full fixed shadow-md">
+    <h1 class="font-semibold text-slate-200 text-2xl">To-Do List Application</h1>
+</nav>
+
+<div class="flex pt-[72px]">
+
+    <!-- ⁡⁣⁣⁢Sidebar⁡ -->
+    <aside class="bg-blue-400 fixed top-[72px] left-0 h-[calc(100vh-72px)] w-48 p-2 space-y-4 text-slate-200">
+    <h2 class="text-center font-semibold text-lg mb-4">Menu</h2>
+    <a href="index.html" class="block py-2 px-3 rounded hover:bg-blue-300" id="da">Dashboard</a>
+    <a href="mylist.html" class="block py-2 px-3 rounded hover:bg-blue-300" id="ml">My List</a>
+    <a href="pomodoro.html" class="block py-2 px-3 rounded hover:bg-blue-300">Pomodoro</a>
+    </aside>
+
+    <!-- ⁡⁣⁣⁢Main Content⁡ -->
+    <main class="flex-1 p-6 ml-60 container">
+    <h1 class="text-2xl font-semibold mb-4">Selamat datang di To-Do List Application</h1>
+    <p>Buat daftar kegiatanmu dan belajar menggunakan teknik Pomodoro!</p>
+
+    <div class="mt-20 w-[1200px]">
+        <p>Buat daftar kegiatanmu!</p>
+        <div class="rounded-lg outline-2 mt-1 h-64 w-[1200px] flex flex-row">
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-spin "></div>
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-bounce"></div>
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-pulse"></div>
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-ping"></div>
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-spin hover:animate-none"></div>
+        </div>
+    </div>
+
+        <div class="mt-20 w-[1200px]">
+        <p>Belajar menggunakan teknik Pomodoro!</p>
+        <div class="rounded-lg outline-2 mt-1 h-64 w-[1200px] flex">
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-spin"></div>
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-bounce"></div>
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-pulse"></div>
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-ping"></div>
+        <div class="bg-violet-400 h-36 w-36 rounded-md m-12 animate-spin hover:animate-none"></div>
+        </div>
+    </div>
+
+    <div class="mb-96"></div>
+    </main>
+</div>
+
+</body>
+</html>

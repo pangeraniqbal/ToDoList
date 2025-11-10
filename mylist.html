@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mylist Preview</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- <link rel="stylesheet" href="respons.css"> -->
+</head>
+<body>
+
+    <!-- Navbar -->
+<nav class="bg-sky-300 flex items-center px-6 py-5 z-20 top-0 w-full fixed shadow-md">
+    <h1 class="font-semibold text-slate-200 text-2xl">To-Do List Application</h1>
+</nav>
+
+<div class="flex pt-[72px]">
+    <!-- Sidebar -->
+    <aside class="bg-blue-400 fixed top-[72px] left-0 h-[calc(100vh-72px)] w-48 p-2 space-y-4 text-slate-200">
+    <h2 class="text-center font-semibold text-lg mb-4">Menu</h2>
+    <a href="index.html" class="block py-2 px-3 rounded hover:bg-blue-300">Dashboard</a>
+    <a href="mylist.html" class="block py-2 px-3 rounded hover:bg-blue-300">My List</a>
+    <a href="pomodoro.html" class="block py-2 px-3 rounded hover:bg-blue-300">Pomodoro</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-6 ml-60">
+    <h1 class="text-2xl font-semibold mb-4">To-Do List Kalender</h1>
+  <p class="text-gray-700 mb-6">Lihat dan tambahkan kegiatan berdasarkan tanggal 📅</p>
+
+  <!-- Kalender Container -->
+  <section class="bg-white shadow-lg rounded-2xl p-6 max-w-6xl">
+    
+    <!-- Header Kalender -->
+    <div class="flex justify-between items-center mb-6">
+      <h2 class="text-xl font-semibold text-sky-600">November 2025</h2>
+      <div class="flex gap-2">
+        <button class="px-3 py-1 bg-sky-100 text-sky-600 rounded-lg hover:bg-sky-200">&lt;</button>
+        <button class="px-3 py-1 bg-sky-100 text-sky-600 rounded-lg hover:bg-sky-200">&gt;</button>
+      </div>
+    </div>
+
+    <!-- Grid Kalender -->
+    <div class="grid grid-cols-7 gap-3 text-center font-medium text-gray-600 mb-2">
+      <div>Min</div>
+      <div>Sen</div>
+      <div>Sel</div>
+      <div>Rab</div>
+      <div>Kam</div>
+      <div>Jum</div>
+      <div>Sab</div>
+    </div>
+
+    <div class="grid grid-cols-7 gap-3 text-sm">
+      <!-- Tanggal Kosong -->
+      <div class="p-4 border rounded-lg bg-gray-50"></div>
+      <div class="p-4 border rounded-lg bg-gray-50"></div>
+      <div class="p-4 border rounded-lg bg-gray-50"></div>
+      <!-- Minggu 1 -->
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">1</div>
+        <ul class="text-left text-xs space-y-1">
+          <li class="bg-sky-100 px-2 py-1 rounded">Belajar HTML</li>
+        </ul>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">2</div>
+        <ul class="text-left text-xs space-y-1">
+          <li class="bg-green-100 px-2 py-1 rounded">Latihan Tailwind</li>
+        </ul>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">3</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">4</div>
+      </div>
+
+      <!-- Minggu 2 -->
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">5</div>
+        <ul class="text-left text-xs space-y-1">
+          <li class="bg-red-100 px-2 py-1 rounded">Deadline Tugas</li>
+        </ul>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">6</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">7</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">8</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">9</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">10</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">11</div>
+      </div>
+
+      <!-- Minggu 3 -->
+       <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">5</div>
+      </div>
+
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">6</div>
+        <ul class="text-left text-xs space-y-1">
+          <li class="bg-red-100 px-2 py-1 rounded">Deadline Tugas Matriks</li>
+        </ul>
+      </div>
+
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">7</div>
+      </div>
+
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">8</div>
+      </div>
+
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">9</div>
+      </div>
+
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">10</div>
+      </div>
+
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">11</div>
+      </div>
+
+      <!-- Minggu 4 -->
+       <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">5</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">6</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">7</div>
+                <ul class="text-left text-xs space-y-1">
+          <li class="bg-red-100 px-2 py-1 rounded">Projek prokom</li>
+        </ul>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">8</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">9</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">10</div>
+      </div>
+      <div class="p-4 border rounded-lg hover:bg-sky-50">
+        <div class="font-semibold text-gray-800 mb-1">11</div>
+      </div>
+
+    </div>
+
+    <!-- Form Tambah Kegiatan -->
+    <div class="mt-8 border-t pt-6">
+      <h3 class="text-lg font-semibold text-sky-700 mb-3">Tambah Kegiatan 📌</h3>
+      <form class="flex flex-col sm:flex-row gap-3">
+        <input type="date" class="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-sky-400">
+        <input type="text" placeholder="Tulis kegiatan baru..."
+          class="flex-1 border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-sky-400">
+        <button class="bg-sky-500 text-white px-4 py-2 rounded-lg hover:bg-sky-600 transition">Tambah</button>
+      </form>
+    </div>
+  </section>
+
+    <div class="mb-96"></div>
+    </main>
+</div>
+
+</body>
+</html>

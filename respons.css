@@ -1,0 +1,57 @@
+/* File: respons.css
+
+  Kita menggunakan "breakpoint" 768px.
+  Artinya, semua style di dalam blok @media ini HANYA akan aktif
+  jika lebar layar 768px atau lebih kecil (ukuran tablet dan HP).
+*/
+
+#da:hover {
+    background-color: blue 300;
+    transform: translateY(2px);
+    
+    box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.2);
+    
+}
+#ml:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 7px 14px rgba(0, 0, 0, 0.25);
+}
+::selection {
+    background-color: white;
+    color: blue;
+}
+
+/* @media (max-width: 768px) {
+
+
+  aside {
+    position: static !important; 
+    width: 100vh !important;     
+    height: auto !important;     
+    
+
+    padding-bottom: 1rem; 
+  }
+
+
+  main {
+    margin-left: 0 !important; 
+    padding: 1rem; 
+  }
+
+
+  .w-\[1200px\] {
+    width: 100% !important; 
+  }
+
+
+  .rounded-lg.outline-2 {
+    flex-direction: column;
+    align-items: center; 
+  }
+
+
+  .rounded-lg.outline-2 > div {
+    margin: 1.5rem;
+  }
+} */
